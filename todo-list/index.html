@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Mes tâches</h1>
+      <p class="remaining" aria-live="polite">
+        <span id="remaining-count" class="remaining__number">0</span>
+        <span id="remaining-label" class="remaining__label"
+          >tâche restante</span
+        >
+      </p>
+    </header>
+
+    <main class="board">
+      <section aria-labelledby="add-title">
+        <h2 id="add-title" class="visually-hidden">Ajouter une tâche</h2>
+        <form id="task-form" class="task-form" novalidate>
+          <label for="task-input" class="visually-hidden">Nouvelle tâche</label>
+          <input
+            type="text"
+            id="task-input"
+            class="task-form__input"
+            placeholder="Que faut-il faire ?"
+            maxlength="120"
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn--primary">Ajouter</button>
+        </form>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+      </section>
+
+      <section aria-labelledby="list-title">
+        <h2 id="list-title" class="visually-hidden">Liste des tâches</h2>
+
+        <nav class="filters" aria-label="Filtrer les tâches">
+          <button
+            type="button"
+            class="filter is-active"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            Toutes
+          </button>
+          <button
+            type="button"
+            class="filter"
+            data-filter="active"
+            aria-pressed="false"
+          >
+            Actives
+          </button>
+          <button
+            type="button"
+            class="filter"
+            data-filter="done"
+            aria-pressed="false"
+          >
+            Terminées
+          </button>
+        </nav>
+
+        <ul id="task-list" class="task-list"></ul>
+        <p id="empty-message" class="empty" hidden></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <button type="button" id="clear-done" class="btn btn--ghost">
+        Supprimer les tâches terminées
+      </button>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
