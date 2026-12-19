@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pierre – Feuille – Ciseaux</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Pierre – Feuille – Ciseaux</h1>
+    <p>Le premier à 5 points gagne la partie.</p>
+  </header>
+
+  <main class="card">
+    <section class="scoreboard" aria-label="Scores">
+      <div class="score">
+        <span class="score__name">Vous</span>
+        <span id="player-score" class="score__value">0</span>
+      </div>
+      <div class="score">
+        <span class="score__name">Ordinateur</span>
+        <span id="computer-score" class="score__value">0</span>
+      </div>
+    </section>
+
+    <section aria-labelledby="choose-title">
+      <h2 id="choose-title" class="section-title">Faites votre choix</h2>
+      <div class="choices">
+        <button type="button" class="choice" data-choice="pierre">
+          <span class="choice__emoji" aria-hidden="true">✊</span>
+          <span>Pierre</span>
+        </button>
+        <button type="button" class="choice" data-choice="feuille">
+          <span class="choice__emoji" aria-hidden="true">✋</span>
+          <span>Feuille</span>
+        </button>
+        <button type="button" class="choice" data-choice="ciseaux">
+          <span class="choice__emoji" aria-hidden="true">✌️</span>
+          <span>Ciseaux</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="outcome" aria-live="polite">
+      <p id="round-detail" class="round-detail">Choisissez pour lancer la manche.</p>
+      <p id="round-result" class="round-result"></p>
+    </section>
+
+    <section aria-labelledby="history-title">
+      <h2 id="history-title" class="section-title">Historique</h2>
+      <ol id="history" class="history"></ol>
+      <p id="history-empty" class="note">Aucune manche jouée.</p>
+    </section>
+
+    <button type="button" id="reset" class="btn">Rejouer / Réinitialiser</button>
+  </main>
+
+  <footer class="site-footer">
+    <a href="../">← Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
