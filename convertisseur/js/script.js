@@ -37,7 +37,7 @@ const CATEGORIES = {
   },
   devises: {
     label: "Devises",
-    // Taux saisis à la main : valeur d'une unité exprimée en TND (à adapter)
+    
     units: {
       TND: unit("Dinar tunisien (TND)", "TND", 1),
       EUR: unit("Euro (EUR)", "EUR", 3.4),
@@ -45,6 +45,7 @@ const CATEGORIES = {
     },
   },
 };
+
 
 const categorySelect = document.getElementById("category");
 const valueInput = document.getElementById("value");
@@ -109,6 +110,7 @@ function convert(value, categoryKey, from, to) {
   return { value: (value * category.units[from].factor) / category.units[to].factor };
 }
 
+// Nombre arrondi (6 décimales max) et lisible (séparateurs français)
 function format(number) {
   return number.toLocaleString("fr-FR", { maximumFractionDigits: 6 });
 }
@@ -150,6 +152,7 @@ function update() {
     " = " + format(result.value) + " " + units[toSelect.value].symbol;
 }
 
+
 valueInput.addEventListener("input", () => {
   touched = true;
   update();
@@ -165,6 +168,7 @@ swapButton.addEventListener("click", () => {
   toSelect.value = previousFrom;
   update();
 });
+
 
 fillSelect(categorySelect, Object.entries(CATEGORIES).map(([key, c]) => [key, c.label]));
 loadCategory();
