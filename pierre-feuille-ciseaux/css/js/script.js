@@ -8,7 +8,7 @@ const CHOICES = {
   ciseaux: { label: "Ciseaux", emoji: "✌️", beats: "feuille" },
 };
 
-// Éléments du DOM
+
 const choiceButtons = document.querySelectorAll(".choice");
 const playerScoreEl = document.getElementById("player-score");
 const computerScoreEl = document.getElementById("computer-score");
