@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Jasmin – Restaurant à Bizerte</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#accueil" class="brand">Le Jasmin</a>
+
+    <button type="button" id="nav-toggle" class="nav-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Ouvrir le menu">
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+      <span class="nav-toggle__bar"></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#carte">La carte</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservation</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <h1>Cuisine tunisienne, au bord de l'eau</h1>
+      <p>Des recettes de famille, des produits frais du marché et le poisson du jour de Bizerte.</p>
+      <a href="#reservation" class="btn">Réserver une table</a>
+    </section>
+
+    <section id="carte" class="section" aria-labelledby="carte-title">
+      <h2 id="carte-title">La carte</h2>
+      <div class="plates">
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : salade méchouia">🥗</div>
+          <div class="plate__body">
+            <h3>Salade méchouia</h3>
+            <p>Poivrons et tomates grillés, ail, huile d'olive et thon.</p>
+            <p class="plate__price">9 TND</p>
+          </div>
+        </article>
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : brik à l'œuf">🥟</div>
+          <div class="plate__body">
+            <h3>Brik à l'œuf</h3>
+            <p>Feuille croustillante, œuf coulant, persil et câpres.</p>
+            <p class="plate__price">6 TND</p>
+          </div>
+        </article>
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : couscous à l'agneau">🍲</div>
+          <div class="plate__body">
+            <h3>Couscous à l'agneau</h3>
+            <p>Semoule fine, légumes de saison et sauce relevée.</p>
+            <p class="plate__price">24 TND</p>
+          </div>
+        </article>
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : poisson grillé">🐟</div>
+          <div class="plate__body">
+            <h3>Poisson grillé du jour</h3>
+            <p>Pêche locale, citron et salade tunisienne.</p>
+            <p class="plate__price">28 TND</p>
+          </div>
+        </article>
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : ojja merguez">🍳</div>
+          <div class="plate__body">
+            <h3>Ojja merguez</h3>
+            <p>Œufs mijotés dans une sauce tomate-piment avec merguez.</p>
+            <p class="plate__price">16 TND</p>
+          </div>
+        </article>
+        <article class="plate">
+          <div class="plate__visual" role="img" aria-label="Illustration : makroudh">🍯</div>
+          <div class="plate__body">
+            <h3>Makroudh au miel</h3>
+            <p>Semoule fourrée aux dattes, frite puis nappée de miel.</p>
+            <p class="plate__price">5 TND</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="section section--alt" aria-labelledby="apropos-title">
+      <h2 id="apropos-title">À propos</h2>
+      <p class="lead">Le Jasmin est un restaurant imaginaire créé pour ce TP. Il met à l'honneur une cuisine simple et généreuse, préparée chaque jour avec des produits locaux, dans une ambiance chaleureuse.</p>
+    </section>
+
+    <section id="reservation" class="section" aria-labelledby="reservation-title">
+      <h2 id="reservation-title">Réservation</h2>
+      <form id="reservation-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Nom</label>
+          <input type="text" id="name" autocomplete="name" aria-describedby="name-error">
+          <p id="name-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="date">Date</label>
+          <input type="date" id="date" aria-describedby="date-error">
+          <p id="date-error" class="field-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="people">Nombre de personnes</label>
+          <input type="number" id="people" min="1" max="12" value="2" aria-describedby="people-error">
+          <p id="people-error" class="field-error" hidden></p>
+        </div>
+        <button type="submit" class="btn">Réserver</button>
+        <p id="form-success" class="form-success" role="status" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__col">
+      <h2>Horaires</h2>
+      <p>Mardi – Dimanche<br>12h00 – 15h00 et 19h00 – 23h00<br>Fermé le lundi</p>
+    </div>
+    <div class="site-footer__col">
+      <h2>Coordonnées</h2>
+      <address>
+        Rue du Port, Bizerte<br>
+        Tél. : +216 72 000 000<br>
+        contact@lejasmin.example
+      </address>
+    </div>
+    <p class="site-footer__back"><a href="../">← Retour à l'accueil du TP</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
