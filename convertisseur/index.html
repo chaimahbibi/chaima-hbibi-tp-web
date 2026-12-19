@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convertisseur d'unités et de devises</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Convertisseur</h1>
+    <p>Longueur, masse, température et devises</p>
+  </header>
+
+  <main class="card">
+    <section aria-labelledby="conv-title">
+      <h2 id="conv-title" class="visually-hidden">Formulaire de conversion</h2>
+
+      <div class="field">
+        <label for="category">Catégorie</label>
+        <select id="category"></select>
+      </div>
+
+      <div class="field">
+        <label for="value">Valeur à convertir</label>
+        <input type="text" id="value" inputmode="decimal" placeholder="Ex. 12,5" autocomplete="off">
+      </div>
+
+      <div class="units">
+        <div class="field">
+          <label for="from-unit">De</label>
+          <select id="from-unit"></select>
+        </div>
+        <button type="button" id="swap" class="swap" aria-label="Inverser les deux unités">⇄</button>
+        <div class="field">
+          <label for="to-unit">Vers</label>
+          <select id="to-unit"></select>
+        </div>
+      </div>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <output id="result" class="result" for="value from-unit to-unit">—</output>
+      <p id="rate-note" class="note" hidden>Taux indicatifs, modifiables dans le fichier script.js.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="../">← Retour à l'accueil</a>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
