@@ -1,5 +1,6 @@
 const root = document.documentElement;
 const themeToggle = document.getElementById("theme-toggle");
+console.log("Theme button:", themeToggle);
 const backToTop = document.getElementById("back-to-top");
 const form = document.getElementById("contact-form");
 const nameInput = document.getElementById("contact-name");
